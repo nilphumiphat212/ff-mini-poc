@@ -1,5 +1,5 @@
 // CR-013 / SPEC-016: persistent asset cache. Bump CACHE only to force-evict everything.
-const CACHE = 'ffm-cache-v24'; // CHG-095: a v23 cache could hold index.html under a model URL (dev server answers a missing file with the page)
+const CACHE = 'ffm-cache-v25'; // CHG-095: a v23 cache could hold index.html under a model URL (dev server answers a missing file with the page); v25 = CHG-107 weapon packs
 const HASHED = /\/assets\/[^/]*-[\w-]{8}\.(js|css)$/;
 
 self.addEventListener('install', () => self.skipWaiting());
